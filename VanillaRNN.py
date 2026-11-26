@@ -1,5 +1,6 @@
 import torch
 import torch.nn as nn
+import numpy as np
 
 
 def initialize_layer(layer, std=np.sqrt(2),bias=0):
