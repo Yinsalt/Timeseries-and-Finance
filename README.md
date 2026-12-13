@@ -1,4 +1,4 @@
-# Timeseries and Finance
+# Timeseries and Finance - PART 3 of the tutorial series
 
 Deep learning architectures for time-series forecasting, built from scratch in PyTorch. The repository accompanies a tutorial series on deep learning with time series. At the end of the series, the models are compared against classical methods and a pre-trained foundation model.
 
